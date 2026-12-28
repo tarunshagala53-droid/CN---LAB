@@ -1,0 +1,195 @@
+C:\Users\nandh>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Ethernet adapter Ethernet 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::1d6b:b56e:6e20:eb79%18
+   IPv4 Address. . . . . . . . . . . : 172.19.31.156
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Default Gateway . . . . . . . . . : 172.19.0.1
+
+C:\Users\nandh>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : Tharun
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek Gaming GbE Family Controller
+   Physical Address. . . . . . . . . : 50-81-40-77-91-D8
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Ethernet adapter Ethernet 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : ExpressVPN TAP Adapter
+   Physical Address. . . . . . . . . : 00-FF-EE-7F-38-B0
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Unknown adapter McAfee VPN:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9
+   Physical Address. . . . . . . . . : 00-FF-53-B6-1B-16
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : CE-6B-1E-0C-02-95
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : EE-6B-1E-0C-02-95
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8822CE 802.11ac PCIe Adapter
+   Physical Address. . . . . . . . . : CC-6B-1E-0C-02-95
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::1d6b:b56e:6e20:eb79%18(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.19.31.156(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Lease Obtained. . . . . . . . . . : 18 December 2026 10:13:02
+   Lease Expires . . . . . . . . . . : 18 December 2026 10:43:01
+   Default Gateway . . . . . . . . . : 172.19.0.1
+   DHCP Server . . . . . . . . . . . : 172.19.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 181168926
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-28-AC-82-F7-50-81-40-77-91-D8
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\nandh>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\nandh>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\nandh>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=88ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=35ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=88ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=108ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 35ms, Maximum = 108ms, Average = 79ms
+
+
+C:\Users\nandh>nslookup google.com
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:1017::8b
+          2404:6800:4000:1017::71
+          2404:6800:4000:1017::66
+          2404:6800:4000:1017::8a
+          192.178.193.101
+          192.178.193.100
+          192.178.193.139
+          192.178.193.113
+          192.178.193.102
+          192.178.193.138
+
+
+C:\Users\nandh>tracert google.com
+
+Tracing route to google.com [192.178.193.101]
+over a maximum of 30 hops:
+
+  1    54 ms    17 ms    11 ms  172.19.0.1
+  2     8 ms    32 ms    19 ms  static-14-192-0-209.ctrls.in [14.192.0.209]
+  3    15 ms   103 ms  1847 ms  198.18.54.14
+  4   404 ms   714 ms     *     10.127.45.38
+  5     *        *        *     Request timed out.
+  6    20 ms   605 ms   415 ms  198.18.161.97
+  7   118 ms  1220 ms   293 ms  198.19.76.6
+  8   377 ms   192 ms   439 ms  192.178.69.242
+  9  2596 ms  1834 ms   209 ms  ly-in-f101.1e100.net [192.178.193.101]
+
+Trace complete.
+
+C:\Users\nandh>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+CC-6B-1E-0C-02-95   \Device\Tcpip_{9C173530-BAD7-46D8-AEA0-E87AA71BB9BB}
+00-FF-EE-7F-38-B0   Media disconnected
+50-81-40-77-91-D8   Media disconnected
+00-FF-53-B6-1B-16   Media disconnected
+
+C:\Users\nandh>
